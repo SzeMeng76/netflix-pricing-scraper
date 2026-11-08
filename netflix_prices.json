@@ -898,21 +898,21 @@
   "IT": [
     {
       "plan": "Standard with ads",
-      "price": "6.99 EUR / month",
+      "price": "7.99 EUR / month",
       "country_code": "IT",
       "source_url": "https://help.netflix.com/en/node/24926/it"
     },
     {
       "plan": "Standard",
-      "price": "13.99 EUR / month",
-      "extra_member_slots": "3.99 € / month",
+      "price": "14.99 EUR / month",
+      "extra_member_slots": "4.99 € / month",
       "country_code": "IT",
       "source_url": "https://help.netflix.com/en/node/24926/it"
     },
     {
       "plan": "Premium",
-      "price": "19.99 EUR / month",
-      "extra_member_slots": "3.99 € / month",
+      "price": "21.99 EUR / month",
+      "extra_member_slots": "4.99 € / month",
       "country_code": "IT",
       "source_url": "https://help.netflix.com/en/node/24926/it"
     }
@@ -1140,21 +1140,21 @@
   "SM": [
     {
       "plan": "Standard with ads",
-      "price": "6.99 EUR / month",
+      "price": "7.99 EUR / month",
       "country_code": "SM",
       "source_url": "https://help.netflix.com/en/node/24926/sm"
     },
     {
       "plan": "Standard",
-      "price": "13.99 EUR / month",
-      "extra_member_slots": "4.99 € / month",
+      "price": "14.99 EUR / month",
+      "extra_member_slots": "5.99 € / month",
       "country_code": "SM",
       "source_url": "https://help.netflix.com/en/node/24926/sm"
     },
     {
       "plan": "Premium",
-      "price": "19.99 EUR / month",
-      "extra_member_slots": "4.99 € / month",
+      "price": "21.99 EUR / month",
+      "extra_member_slots": "5.99 € / month",
       "country_code": "SM",
       "source_url": "https://help.netflix.com/en/node/24926/sm"
     }
@@ -1162,21 +1162,21 @@
   "VA": [
     {
       "plan": "Standard with ads",
-      "price": "6.99 EUR / month",
+      "price": "7.99 EUR / month",
       "country_code": "VA",
       "source_url": "https://help.netflix.com/en/node/24926/va"
     },
     {
       "plan": "Standard",
-      "price": "13.99 EUR / month",
-      "extra_member_slots": "4.99 € / month",
+      "price": "14.99 EUR / month",
+      "extra_member_slots": "5.99 € / month",
       "country_code": "VA",
       "source_url": "https://help.netflix.com/en/node/24926/va"
     },
     {
       "plan": "Premium",
-      "price": "19.99 EUR / month",
-      "extra_member_slots": "4.99 € / month",
+      "price": "21.99 EUR / month",
+      "extra_member_slots": "5.99 € / month",
       "country_code": "VA",
       "source_url": "https://help.netflix.com/en/node/24926/va"
     }
@@ -1331,12 +1331,14 @@
     {
       "plan": "Standard",
       "price": "11.49 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "SK",
       "source_url": "https://help.netflix.com/en/node/24926/sk"
     },
     {
       "plan": "Premium",
       "price": "13.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "SK",
       "source_url": "https://help.netflix.com/en/node/24926/sk"
     },
@@ -1395,12 +1397,14 @@
     {
       "plan": "Standard",
       "price": "8.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "BG",
       "source_url": "https://help.netflix.com/en/node/24926/bg"
     },
     {
       "plan": "Premium",
       "price": "10.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "BG",
       "source_url": "https://help.netflix.com/en/node/24926/bg"
     },
@@ -1414,19 +1418,21 @@
   "HR": [
     {
       "plan": "Standard",
-      "price": "9.99 EUR / month",
+      "price": "11.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "HR",
       "source_url": "https://help.netflix.com/en/node/24926/hr"
     },
     {
       "plan": "Premium",
-      "price": "12.99 EUR / month",
+      "price": "14.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "HR",
       "source_url": "https://help.netflix.com/en/node/24926/hr"
     },
     {
       "plan": "Basic",
-      "price": "5.99 EUR / month",
+      "price": "6.99 EUR / month",
       "country_code": "HR",
       "source_url": "https://help.netflix.com/en/node/24926/hr"
     }
@@ -1457,12 +1463,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "EE",
       "source_url": "https://help.netflix.com/en/node/24926/ee"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "EE",
       "source_url": "https://help.netflix.com/en/node/24926/ee"
     },
@@ -1477,12 +1485,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "LV",
       "source_url": "https://help.netflix.com/en/node/24926/lv"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "LV",
       "source_url": "https://help.netflix.com/en/node/24926/lv"
     },
@@ -1497,12 +1507,14 @@
     {
       "plan": "Standard",
       "price": "10.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "LT",
       "source_url": "https://help.netflix.com/en/node/24926/lt"
     },
     {
       "plan": "Premium",
       "price": "13.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "LT",
       "source_url": "https://help.netflix.com/en/node/24926/lt"
     },
@@ -1517,12 +1529,14 @@
     {
       "plan": "Standard",
       "price": "8.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "RS",
       "source_url": "https://help.netflix.com/en/node/24926/rs"
     },
     {
       "plan": "Premium",
       "price": "10.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "RS",
       "source_url": "https://help.netflix.com/en/node/24926/rs"
     },
@@ -1537,12 +1551,14 @@
     {
       "plan": "Standard",
       "price": "7.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "ME",
       "source_url": "https://help.netflix.com/en/node/24926/me"
     },
     {
       "plan": "Premium",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "ME",
       "source_url": "https://help.netflix.com/en/node/24926/me"
     },
@@ -1579,12 +1595,14 @@
     {
       "plan": "Standard",
       "price": "7.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "MK",
       "source_url": "https://help.netflix.com/en/node/24926/mk"
     },
     {
       "plan": "Premium",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "MK",
       "source_url": "https://help.netflix.com/en/node/24926/mk"
     },
@@ -1599,12 +1617,14 @@
     {
       "plan": "Standard",
       "price": "7.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "AL",
       "source_url": "https://help.netflix.com/en/node/24926/al"
     },
     {
       "plan": "Premium",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "AL",
       "source_url": "https://help.netflix.com/en/node/24926/al"
     },
@@ -1641,12 +1661,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "BY",
       "source_url": "https://help.netflix.com/en/node/24926/by"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "BY",
       "source_url": "https://help.netflix.com/en/node/24926/by"
     },
@@ -1683,12 +1705,14 @@
     {
       "plan": "Standard",
       "price": "11.79 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "GE",
       "source_url": "https://help.netflix.com/en/node/24926/ge"
     },
     {
       "plan": "Premium",
       "price": "13.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "GE",
       "source_url": "https://help.netflix.com/en/node/24926/ge"
     },
@@ -1703,12 +1727,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "AM",
       "source_url": "https://help.netflix.com/en/node/24926/am"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "AM",
       "source_url": "https://help.netflix.com/en/node/24926/am"
     },
@@ -1767,12 +1793,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "KG",
       "source_url": "https://help.netflix.com/en/node/24926/kg"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "KG",
       "source_url": "https://help.netflix.com/en/node/24926/kg"
     },
@@ -1787,12 +1815,14 @@
     {
       "plan": "Standard",
       "price": "11.79 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "TJ",
       "source_url": "https://help.netflix.com/en/node/24926/tj"
     },
     {
       "plan": "Premium",
       "price": "13.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "TJ",
       "source_url": "https://help.netflix.com/en/node/24926/tj"
     },
@@ -1807,12 +1837,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "TM",
       "source_url": "https://help.netflix.com/en/node/24926/tm"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "TM",
       "source_url": "https://help.netflix.com/en/node/24926/tm"
     },
@@ -1827,12 +1859,14 @@
     {
       "plan": "Standard",
       "price": "9.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "UZ",
       "source_url": "https://help.netflix.com/en/node/24926/uz"
     },
     {
       "plan": "Premium",
       "price": "11.99 EUR / month",
+      "extra_member_slots": "2.99 € / month",
       "country_code": "UZ",
       "source_url": "https://help.netflix.com/en/node/24926/uz"
     },
@@ -1933,12 +1967,14 @@
     {
       "plan": "Standard",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MO",
       "source_url": "https://help.netflix.com/en/node/24926/mo"
     },
     {
       "plan": "Premium",
       "price": "11.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MO",
       "source_url": "https://help.netflix.com/en/node/24926/mo"
     },
@@ -2113,12 +2149,14 @@
     {
       "plan": "Standard",
       "price": "13.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "BN",
       "source_url": "https://help.netflix.com/en/node/24926/bn"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "BN",
       "source_url": "https://help.netflix.com/en/node/24926/bn"
     },
@@ -2139,12 +2177,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KH",
       "source_url": "https://help.netflix.com/en/node/24926/kh"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KH",
       "source_url": "https://help.netflix.com/en/node/24926/kh"
     },
@@ -2165,12 +2205,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LA",
       "source_url": "https://help.netflix.com/en/node/24926/la"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LA",
       "source_url": "https://help.netflix.com/en/node/24926/la"
     },
@@ -2191,12 +2233,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MM",
       "source_url": "https://help.netflix.com/en/node/24926/mm"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MM",
       "source_url": "https://help.netflix.com/en/node/24926/mm"
     },
@@ -2217,12 +2261,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TL",
       "source_url": "https://help.netflix.com/en/node/24926/tl"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TL",
       "source_url": "https://help.netflix.com/en/node/24926/tl"
     },
@@ -2295,12 +2341,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BD",
       "source_url": "https://help.netflix.com/en/node/24926/bd"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BD",
       "source_url": "https://help.netflix.com/en/node/24926/bd"
     },
@@ -2349,12 +2397,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "NP",
       "source_url": "https://help.netflix.com/en/node/24926/np"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "NP",
       "source_url": "https://help.netflix.com/en/node/24926/np"
     },
@@ -2375,12 +2425,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BT",
       "source_url": "https://help.netflix.com/en/node/24926/bt"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BT",
       "source_url": "https://help.netflix.com/en/node/24926/bt"
     },
@@ -2401,12 +2453,14 @@
     {
       "plan": "Standard",
       "price": "13.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "MV",
       "source_url": "https://help.netflix.com/en/node/24926/mv"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "MV",
       "source_url": "https://help.netflix.com/en/node/24926/mv"
     },
@@ -2427,12 +2481,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "AF",
       "source_url": "https://help.netflix.com/en/node/24926/af"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "AF",
       "source_url": "https://help.netflix.com/en/node/24926/af"
     },
@@ -2447,12 +2503,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IR",
       "source_url": "https://help.netflix.com/en/node/24926/ir"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IR",
       "source_url": "https://help.netflix.com/en/node/24926/ir"
     },
@@ -2487,12 +2545,14 @@
     {
       "plan": "Standard",
       "price": "49 SAR / month",
+      "extra_member_slots": "18 SAR / month",
       "country_code": "SA",
       "source_url": "https://help.netflix.com/en/node/24926/sa"
     },
     {
       "plan": "Premium",
       "price": "71 SAR / month",
+      "extra_member_slots": "18 SAR / month",
       "country_code": "SA",
       "source_url": "https://help.netflix.com/en/node/24926/sa"
     },
@@ -2507,12 +2567,14 @@
     {
       "plan": "Standard",
       "price": "49 AED / month",
+      "extra_member_slots": "18 AED / month",
       "country_code": "AE",
       "source_url": "https://help.netflix.com/en/node/24926/ae"
     },
     {
       "plan": "Premium",
       "price": "71 AED / month",
+      "extra_member_slots": "18 AED / month",
       "country_code": "AE",
       "source_url": "https://help.netflix.com/en/node/24926/ae"
     },
@@ -2549,12 +2611,14 @@
     {
       "plan": "Standard",
       "price": "11.99 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "KW",
       "source_url": "https://help.netflix.com/en/node/24926/kw"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "KW",
       "source_url": "https://help.netflix.com/en/node/24926/kw"
     },
@@ -2569,12 +2633,14 @@
     {
       "plan": "Standard",
       "price": "10.49 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "BH",
       "source_url": "https://help.netflix.com/en/node/24926/bh"
     },
     {
       "plan": "Premium",
       "price": "15.79 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "BH",
       "source_url": "https://help.netflix.com/en/node/24926/bh"
     },
@@ -2589,12 +2655,14 @@
     {
       "plan": "Standard",
       "price": "10.49 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "OM",
       "source_url": "https://help.netflix.com/en/node/24926/om"
     },
     {
       "plan": "Premium",
       "price": "15.79 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "OM",
       "source_url": "https://help.netflix.com/en/node/24926/om"
     },
@@ -2609,12 +2677,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "JO",
       "source_url": "https://help.netflix.com/en/node/24926/jo"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "JO",
       "source_url": "https://help.netflix.com/en/node/24926/jo"
     },
@@ -2629,12 +2699,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LB",
       "source_url": "https://help.netflix.com/en/node/24926/lb"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LB",
       "source_url": "https://help.netflix.com/en/node/24926/lb"
     },
@@ -2649,12 +2721,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IQ",
       "source_url": "https://help.netflix.com/en/node/24926/iq"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IQ",
       "source_url": "https://help.netflix.com/en/node/24926/iq"
     },
@@ -2669,12 +2743,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "YE",
       "source_url": "https://help.netflix.com/en/node/24926/ye"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "YE",
       "source_url": "https://help.netflix.com/en/node/24926/ye"
     },
@@ -2711,12 +2787,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "PS",
       "source_url": "https://help.netflix.com/en/node/24926/ps"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "PS",
       "source_url": "https://help.netflix.com/en/node/24926/ps"
     },
@@ -2731,12 +2809,14 @@
     {
       "plan": "Standard",
       "price": "12.49 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "CY",
       "source_url": "https://help.netflix.com/en/node/24926/cy"
     },
     {
       "plan": "Premium",
       "price": "15.99 EUR / month",
+      "extra_member_slots": "3.99 € / month",
       "country_code": "CY",
       "source_url": "https://help.netflix.com/en/node/24926/cy"
     },
@@ -2751,12 +2831,14 @@
     {
       "plan": "Standard",
       "price": "190 EGP / month",
+      "extra_member_slots": "60 EGP / month",
       "country_code": "EG",
       "source_url": "https://help.netflix.com/en/node/24926/eg"
     },
     {
       "plan": "Premium",
       "price": "270 EGP / month",
+      "extra_member_slots": "60 EGP / month",
       "country_code": "EG",
       "source_url": "https://help.netflix.com/en/node/24926/eg"
     },
@@ -2771,12 +2853,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LY",
       "source_url": "https://help.netflix.com/en/node/24926/ly"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LY",
       "source_url": "https://help.netflix.com/en/node/24926/ly"
     },
@@ -2791,12 +2875,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TN",
       "source_url": "https://help.netflix.com/en/node/24926/tn"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TN",
       "source_url": "https://help.netflix.com/en/node/24926/tn"
     },
@@ -2811,12 +2897,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "DZ",
       "source_url": "https://help.netflix.com/en/node/24926/dz"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "DZ",
       "source_url": "https://help.netflix.com/en/node/24926/dz"
     },
@@ -2853,12 +2941,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SD",
       "source_url": "https://help.netflix.com/en/node/24926/sd"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SD",
       "source_url": "https://help.netflix.com/en/node/24926/sd"
     },
@@ -2873,12 +2963,14 @@
     {
       "plan": "Standard",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "EH",
       "source_url": "https://help.netflix.com/en/node/24926/eh"
     },
     {
       "plan": "Premium",
       "price": "11.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "EH",
       "source_url": "https://help.netflix.com/en/node/24926/eh"
     },
@@ -2893,12 +2985,14 @@
     {
       "plan": "Standard",
       "price": "6,500 NGN / month",
+      "extra_member_slots": "2500 NGN / month",
       "country_code": "NG",
       "source_url": "https://help.netflix.com/en/node/24926/ng"
     },
     {
       "plan": "Premium",
       "price": "8,500 NGN / month",
+      "extra_member_slots": "2500 NGN / month",
       "country_code": "NG",
       "source_url": "https://help.netflix.com/en/node/24926/ng"
     },
@@ -2947,12 +3041,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SN",
       "source_url": "https://help.netflix.com/en/node/24926/sn"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SN",
       "source_url": "https://help.netflix.com/en/node/24926/sn"
     },
@@ -2973,12 +3069,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ML",
       "source_url": "https://help.netflix.com/en/node/24926/ml"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ML",
       "source_url": "https://help.netflix.com/en/node/24926/ml"
     },
@@ -2999,12 +3097,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BF",
       "source_url": "https://help.netflix.com/en/node/24926/bf"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BF",
       "source_url": "https://help.netflix.com/en/node/24926/bf"
     },
@@ -3025,12 +3125,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "NE",
       "source_url": "https://help.netflix.com/en/node/24926/ne"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "NE",
       "source_url": "https://help.netflix.com/en/node/24926/ne"
     },
@@ -3051,12 +3153,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GN",
       "source_url": "https://help.netflix.com/en/node/24926/gn"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GN",
       "source_url": "https://help.netflix.com/en/node/24926/gn"
     },
@@ -3077,12 +3181,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SL",
       "source_url": "https://help.netflix.com/en/node/24926/sl"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SL",
       "source_url": "https://help.netflix.com/en/node/24926/sl"
     },
@@ -3103,12 +3209,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LR",
       "source_url": "https://help.netflix.com/en/node/24926/lr"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LR",
       "source_url": "https://help.netflix.com/en/node/24926/lr"
     },
@@ -3129,12 +3237,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CI",
       "source_url": "https://help.netflix.com/en/node/24926/ci"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CI",
       "source_url": "https://help.netflix.com/en/node/24926/ci"
     },
@@ -3155,12 +3265,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GM",
       "source_url": "https://help.netflix.com/en/node/24926/gm"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GM",
       "source_url": "https://help.netflix.com/en/node/24926/gm"
     },
@@ -3181,12 +3293,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GW",
       "source_url": "https://help.netflix.com/en/node/24926/gw"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GW",
       "source_url": "https://help.netflix.com/en/node/24926/gw"
     },
@@ -3207,12 +3321,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CV",
       "source_url": "https://help.netflix.com/en/node/24926/cv"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CV",
       "source_url": "https://help.netflix.com/en/node/24926/cv"
     },
@@ -3233,12 +3349,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MR",
       "source_url": "https://help.netflix.com/en/node/24926/mr"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MR",
       "source_url": "https://help.netflix.com/en/node/24926/mr"
     },
@@ -3259,12 +3377,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TG",
       "source_url": "https://help.netflix.com/en/node/24926/tg"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TG",
       "source_url": "https://help.netflix.com/en/node/24926/tg"
     },
@@ -3285,12 +3405,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BJ",
       "source_url": "https://help.netflix.com/en/node/24926/bj"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BJ",
       "source_url": "https://help.netflix.com/en/node/24926/bj"
     },
@@ -3311,12 +3433,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CD",
       "source_url": "https://help.netflix.com/en/node/24926/cd"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CD",
       "source_url": "https://help.netflix.com/en/node/24926/cd"
     },
@@ -3337,12 +3461,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CG",
       "source_url": "https://help.netflix.com/en/node/24926/cg"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CG",
       "source_url": "https://help.netflix.com/en/node/24926/cg"
     },
@@ -3363,12 +3489,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CF",
       "source_url": "https://help.netflix.com/en/node/24926/cf"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CF",
       "source_url": "https://help.netflix.com/en/node/24926/cf"
     },
@@ -3389,12 +3517,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CM",
       "source_url": "https://help.netflix.com/en/node/24926/cm"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CM",
       "source_url": "https://help.netflix.com/en/node/24926/cm"
     },
@@ -3415,12 +3545,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TD",
       "source_url": "https://help.netflix.com/en/node/24926/td"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TD",
       "source_url": "https://help.netflix.com/en/node/24926/td"
     },
@@ -3441,12 +3573,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GQ",
       "source_url": "https://help.netflix.com/en/node/24926/gq"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GQ",
       "source_url": "https://help.netflix.com/en/node/24926/gq"
     },
@@ -3467,12 +3601,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GA",
       "source_url": "https://help.netflix.com/en/node/24926/ga"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "GA",
       "source_url": "https://help.netflix.com/en/node/24926/ga"
     },
@@ -3493,12 +3629,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ST",
       "source_url": "https://help.netflix.com/en/node/24926/st"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ST",
       "source_url": "https://help.netflix.com/en/node/24926/st"
     },
@@ -3519,12 +3657,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "AO",
       "source_url": "https://help.netflix.com/en/node/24926/ao"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "AO",
       "source_url": "https://help.netflix.com/en/node/24926/ao"
     },
@@ -3545,12 +3685,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ET",
       "source_url": "https://help.netflix.com/en/node/24926/et"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ET",
       "source_url": "https://help.netflix.com/en/node/24926/et"
     },
@@ -3571,12 +3713,14 @@
     {
       "plan": "Standard",
       "price": "700 KES / month",
+      "extra_member_slots": "250 KES / month",
       "country_code": "KE",
       "source_url": "https://help.netflix.com/en/node/24926/ke"
     },
     {
       "plan": "Premium",
       "price": "1,100 KES / month",
+      "extra_member_slots": "250 KES / month",
       "country_code": "KE",
       "source_url": "https://help.netflix.com/en/node/24926/ke"
     },
@@ -3597,12 +3741,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "UG",
       "source_url": "https://help.netflix.com/en/node/24926/ug"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "UG",
       "source_url": "https://help.netflix.com/en/node/24926/ug"
     },
@@ -3651,12 +3797,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "RW",
       "source_url": "https://help.netflix.com/en/node/24926/rw"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "RW",
       "source_url": "https://help.netflix.com/en/node/24926/rw"
     },
@@ -3677,12 +3825,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BI",
       "source_url": "https://help.netflix.com/en/node/24926/bi"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BI",
       "source_url": "https://help.netflix.com/en/node/24926/bi"
     },
@@ -3703,12 +3853,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SO",
       "source_url": "https://help.netflix.com/en/node/24926/so"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SO",
       "source_url": "https://help.netflix.com/en/node/24926/so"
     },
@@ -3729,12 +3881,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "DJ",
       "source_url": "https://help.netflix.com/en/node/24926/dj"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "DJ",
       "source_url": "https://help.netflix.com/en/node/24926/dj"
     },
@@ -3755,12 +3909,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ER",
       "source_url": "https://help.netflix.com/en/node/24926/er"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ER",
       "source_url": "https://help.netflix.com/en/node/24926/er"
     },
@@ -3781,12 +3937,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SS",
       "source_url": "https://help.netflix.com/en/node/24926/ss"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SS",
       "source_url": "https://help.netflix.com/en/node/24926/ss"
     },
@@ -3807,12 +3965,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MG",
       "source_url": "https://help.netflix.com/en/node/24926/mg"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MG",
       "source_url": "https://help.netflix.com/en/node/24926/mg"
     },
@@ -3833,12 +3993,14 @@
     {
       "plan": "Standard",
       "price": "8.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MU",
       "source_url": "https://help.netflix.com/en/node/24926/mu"
     },
     {
       "plan": "Premium",
       "price": "11.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MU",
       "source_url": "https://help.netflix.com/en/node/24926/mu"
     },
@@ -3859,12 +4021,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SC",
       "source_url": "https://help.netflix.com/en/node/24926/sc"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SC",
       "source_url": "https://help.netflix.com/en/node/24926/sc"
     },
@@ -3885,12 +4049,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KM",
       "source_url": "https://help.netflix.com/en/node/24926/km"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KM",
       "source_url": "https://help.netflix.com/en/node/24926/km"
     },
@@ -3955,12 +4121,14 @@
     {
       "plan": "Standard",
       "price": "179 ZAR / month",
+      "extra_member_slots": "69 ZAR / month",
       "country_code": "ZA",
       "source_url": "https://help.netflix.com/en/node/24926/za"
     },
     {
       "plan": "Premium",
       "price": "229 ZAR / month",
+      "extra_member_slots": "69 ZAR / month",
       "country_code": "ZA",
       "source_url": "https://help.netflix.com/en/node/24926/za"
     },
@@ -4009,12 +4177,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BW",
       "source_url": "https://help.netflix.com/en/node/24926/bw"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "BW",
       "source_url": "https://help.netflix.com/en/node/24926/bw"
     },
@@ -4035,12 +4205,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ZW",
       "source_url": "https://help.netflix.com/en/node/24926/zw"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "ZW",
       "source_url": "https://help.netflix.com/en/node/24926/zw"
     },
@@ -4089,12 +4261,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MW",
       "source_url": "https://help.netflix.com/en/node/24926/mw"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MW",
       "source_url": "https://help.netflix.com/en/node/24926/mw"
     },
@@ -4115,12 +4289,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MZ",
       "source_url": "https://help.netflix.com/en/node/24926/mz"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "MZ",
       "source_url": "https://help.netflix.com/en/node/24926/mz"
     },
@@ -4141,12 +4317,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SZ",
       "source_url": "https://help.netflix.com/en/node/24926/sz"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SZ",
       "source_url": "https://help.netflix.com/en/node/24926/sz"
     },
@@ -4167,12 +4345,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LS",
       "source_url": "https://help.netflix.com/en/node/24926/ls"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "LS",
       "source_url": "https://help.netflix.com/en/node/24926/ls"
     },
@@ -4237,12 +4417,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "PG",
       "source_url": "https://help.netflix.com/en/node/24926/pg"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "PG",
       "source_url": "https://help.netflix.com/en/node/24926/pg"
     },
@@ -4263,12 +4445,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "FJ",
       "source_url": "https://help.netflix.com/en/node/24926/fj"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "FJ",
       "source_url": "https://help.netflix.com/en/node/24926/fj"
     },
@@ -4289,12 +4473,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SB",
       "source_url": "https://help.netflix.com/en/node/24926/sb"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SB",
       "source_url": "https://help.netflix.com/en/node/24926/sb"
     },
@@ -4315,12 +4501,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "VU",
       "source_url": "https://help.netflix.com/en/node/24926/vu"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "VU",
       "source_url": "https://help.netflix.com/en/node/24926/vu"
     },
@@ -4341,12 +4529,14 @@
     {
       "plan": "Standard",
       "price": "13.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "NC",
       "source_url": "https://help.netflix.com/en/node/24926/nc"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "NC",
       "source_url": "https://help.netflix.com/en/node/24926/nc"
     },
@@ -4367,12 +4557,14 @@
     {
       "plan": "Standard",
       "price": "13.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "PF",
       "source_url": "https://help.netflix.com/en/node/24926/pf"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "PF",
       "source_url": "https://help.netflix.com/en/node/24926/pf"
     },
@@ -4415,12 +4607,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TO",
       "source_url": "https://help.netflix.com/en/node/24926/to"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TO",
       "source_url": "https://help.netflix.com/en/node/24926/to"
     },
@@ -4441,12 +4635,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "WS",
       "source_url": "https://help.netflix.com/en/node/24926/ws"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "WS",
       "source_url": "https://help.netflix.com/en/node/24926/ws"
     },
@@ -4467,12 +4663,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KI",
       "source_url": "https://help.netflix.com/en/node/24926/ki"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "KI",
       "source_url": "https://help.netflix.com/en/node/24926/ki"
     },
@@ -4493,12 +4691,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TV",
       "source_url": "https://help.netflix.com/en/node/24926/tv"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "TV",
       "source_url": "https://help.netflix.com/en/node/24926/tv"
     },
@@ -4569,12 +4769,14 @@
     {
       "plan": "Standard",
       "price": "19.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "MH",
       "source_url": "https://help.netflix.com/en/node/24926/mh"
     },
     {
       "plan": "Premium",
       "price": "26.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "MH",
       "source_url": "https://help.netflix.com/en/node/24926/mh"
     }
@@ -4605,12 +4807,14 @@
     {
       "plan": "Standard",
       "price": "13.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "NR",
       "source_url": "https://help.netflix.com/en/node/24926/nr"
     },
     {
       "plan": "Premium",
       "price": "17.99 USD / month",
+      "extra_member_slots": "6.99 $ / month",
       "country_code": "NR",
       "source_url": "https://help.netflix.com/en/node/24926/nr"
     },
@@ -4671,12 +4875,14 @@
     {
       "plan": "Standard",
       "price": "15.99 EUR / month",
+      "extra_member_slots": "4.99 € / month",
       "country_code": "AX",
       "source_url": "https://help.netflix.com/en/node/24926/ax"
     },
     {
       "plan": "Premium",
       "price": "19.99 EUR / month",
+      "extra_member_slots": "4.99 € / month",
       "country_code": "AX",
       "source_url": "https://help.netflix.com/en/node/24926/ax"
     },
@@ -4711,12 +4917,14 @@
     {
       "plan": "Standard",
       "price": "11.49 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "BV",
       "source_url": "https://help.netflix.com/en/node/24926/bv"
     },
     {
       "plan": "Premium",
       "price": "13.49 USD / month",
+      "extra_member_slots": "3.99 $ / month",
       "country_code": "BV",
       "source_url": "https://help.netflix.com/en/node/24926/bv"
     },
@@ -4731,12 +4939,14 @@
     {
       "plan": "Standard",
       "price": "19.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "HM",
       "source_url": "https://help.netflix.com/en/node/24926/hm"
     },
     {
       "plan": "Premium",
       "price": "26.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "HM",
       "source_url": "https://help.netflix.com/en/node/24926/hm"
     },
@@ -4773,12 +4983,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CX",
       "source_url": "https://help.netflix.com/en/node/24926/cx"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "CX",
       "source_url": "https://help.netflix.com/en/node/24926/cx"
     },
@@ -4815,12 +5027,14 @@
     {
       "plan": "Standard",
       "price": "14.99 EUR / month",
+      "extra_member_slots": "6.99 € / month",
       "country_code": "TF",
       "source_url": "https://help.netflix.com/en/node/24926/tf"
     },
     {
       "plan": "Premium",
       "price": "21.99 EUR / month",
+      "extra_member_slots": "6.99 € / month",
       "country_code": "TF",
       "source_url": "https://help.netflix.com/en/node/24926/tf"
     }
@@ -4939,12 +5153,14 @@
     {
       "plan": "Standard",
       "price": "19.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "UM",
       "source_url": "https://help.netflix.com/en/node/24926/um"
     },
     {
       "plan": "Premium",
       "price": "26.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "UM",
       "source_url": "https://help.netflix.com/en/node/24926/um"
     },
@@ -5069,12 +5285,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "WF",
       "source_url": "https://help.netflix.com/en/node/24926/wf"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "WF",
       "source_url": "https://help.netflix.com/en/node/24926/wf"
     },
@@ -5249,12 +5467,14 @@
     {
       "plan": "Standard",
       "price": "19.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "GS",
       "source_url": "https://help.netflix.com/en/node/24926/gs"
     },
     {
       "plan": "Premium",
       "price": "26.99 USD / month",
+      "extra_member_slots": "9.99 $ / month",
       "country_code": "GS",
       "source_url": "https://help.netflix.com/en/node/24926/gs"
     },
@@ -5269,12 +5489,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SH",
       "source_url": "https://help.netflix.com/en/node/24926/sh"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "SH",
       "source_url": "https://help.netflix.com/en/node/24926/sh"
     },
@@ -5317,12 +5539,14 @@
     {
       "plan": "Standard",
       "price": "7.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IO",
       "source_url": "https://help.netflix.com/en/node/24926/io"
     },
     {
       "plan": "Premium",
       "price": "9.99 USD / month",
+      "extra_member_slots": "2.99 $ / month",
       "country_code": "IO",
       "source_url": "https://help.netflix.com/en/node/24926/io"
     },
