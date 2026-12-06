@@ -1880,19 +1880,21 @@
   "JP": [
     {
       "plan": "Standard",
-      "price": "1,590 JPY / month",
+      "price": "1,790 JPY / month",
+      "extra_member_slots": "590 JPY / month",
       "country_code": "JP",
       "source_url": "https://help.netflix.com/en/node/24926/jp"
     },
     {
       "plan": "Premium",
-      "price": "2,290 JPY / month",
+      "price": "2,590 JPY / month",
+      "extra_member_slots": "590 JPY / month",
       "country_code": "JP",
       "source_url": "https://help.netflix.com/en/node/24926/jp"
     },
     {
       "plan": "Standard with ads",
-      "price": "890 JPY / month",
+      "price": "990 JPY / month",
       "country_code": "JP",
       "source_url": "https://help.netflix.com/en/node/24926/jp"
     }
@@ -2066,27 +2068,27 @@
   "VN": [
     {
       "plan": "Standard",
-      "price": "231,000 VND / month",
+      "price": "262,000 VND / month",
       "extra_member_slots": "79,000 VND / month",
       "country_code": "VN",
       "source_url": "https://help.netflix.com/en/node/24926/vn"
     },
     {
       "plan": "Premium",
-      "price": "273,000 VND / month",
+      "price": "318,000 VND / month",
       "extra_member_slots": "79,000 VND / month",
       "country_code": "VN",
       "source_url": "https://help.netflix.com/en/node/24926/vn"
     },
     {
       "plan": "Basic",
-      "price": "114,000 VND / month",
+      "price": "129,000 VND / month",
       "country_code": "VN",
       "source_url": "https://help.netflix.com/en/node/24926/vn"
     },
     {
       "plan": "Mobile",
-      "price": "74,000 VND / month",
+      "price": "78,000 VND / month",
       "country_code": "VN",
       "source_url": "https://help.netflix.com/en/node/24926/vn"
     }
