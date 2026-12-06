@@ -17,7 +17,9 @@ env:
 
 jobs:
   scrape-and-update:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest now resolves to 26.04, which the Playwright CLI's
+    # install-deps does not support (it exits before installing anything).
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     
     steps:
